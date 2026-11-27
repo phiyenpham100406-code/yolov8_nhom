@@ -1,0 +1,29 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Dataset và dữ liệu thô
+dataset/
+raw/
+
+# YOLO training results
+runs/
+wandb/
+
+# Cache
+.cache/
+*.cache
+
+# Temporary files
+*.tmp
+.DS_Store
